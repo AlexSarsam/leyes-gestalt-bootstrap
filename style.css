@@ -1,0 +1,99 @@
+﻿:root {
+    --bs-primary: #6366f1;
+    --bs-secondary: #8b5cf6;
+    --bs-light: #f8fafc;
+    --bs-dark: #1e293b;
+}
+
+[data-bs-theme="dark"] {
+    --bs-primary: #818cf8;
+    --bs-secondary: #a78bfa;
+    --bs-body-bg: #0f172a;
+    --bs-body-color: #e2e8f0;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.7;
+    padding-top: 76px;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--bs-primary), var(--bs-secondary));
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.law-section {
+    min-height: 100vh;
+    padding: 5rem 0;
+    display: flex;
+    align-items: center;
+}
+
+.law-section:nth-child(even) {
+    background-color: var(--bs-light);
+}
+
+.parallax-section {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+}
+
+.parallax-section-2 {
+    background: linear-gradient(135deg, #10b981, #06b6d4);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+}
+
+.parallax-section-3 {
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+}
+
+.parallax-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+figure img {
+    border-radius: 0.75rem;
+    transition: transform 0.3s ease;
+}
+
+figure img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px;
+    }
+
+    .law-section {
+        padding: 3rem 0;
+        min-height: auto;
+    }
+
+    .parallax-section,
+    .parallax-section-2,
+    .parallax-section-3 {
+        background-attachment: scroll;
+    }
+}
